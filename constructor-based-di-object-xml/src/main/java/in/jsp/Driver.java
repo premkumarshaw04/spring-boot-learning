@@ -6,7 +6,10 @@ import org.springframework.context.support.ClassPathXmlApplicationContext;
 public class Driver {
 	public static void main(String[] args) {
 		BeanFactory bf = new ClassPathXmlApplicationContext("config.xml");
-		Car c = (Car)bf.getBean("myCar", Car.class);
-		c.drive();
+		Car car = (Car)bf.getBean("myCar");
+		System.out.println(car.getBrand());
+		System.out.println(car.getColor());
+		System.out.println(car.getModel());
+		System.out.println(car.getPrice());
 	}
 }
