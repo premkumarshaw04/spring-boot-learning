@@ -1,0 +1,10 @@
+package in.jsp;
+
+import java.util.Map;
+
+public class Restraunt {
+	private String name;
+	private String location;
+	Map<String, Double> dishes;
+	
+}

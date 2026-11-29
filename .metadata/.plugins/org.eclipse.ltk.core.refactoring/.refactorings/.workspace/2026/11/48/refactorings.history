@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy Project &apos;setter-based-di-object-xml&apos;" description="Copy Project &apos;setter-based-di-object-xml&apos;" destination="C:/Users/ps690/OneDrive/Desktop/Spring" element="/setter-based-di-object-xml" flags="7" id="org.eclipse.ltk.core.refactoring.copyproject.resource" name="constructor-based-di-object-xml" stamp="1795610137128"/>
+</session>
