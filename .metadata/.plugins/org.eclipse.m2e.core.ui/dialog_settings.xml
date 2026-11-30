@@ -2,6 +2,7 @@
 <section name="Workbench">
 	<section name="MavenProjectWizardLocationPage">
 		<list key="location">
+			<item value="C:\Users\ps690\OneDrive\Desktop\Spring\setter-based-di-value-annotation\src\main\java\in\jsp\Driver.java"/>
 			<item value="C:\Users\ps690\OneDrive\Desktop\Spring\constructor-based-di-object-xml\src\main\java\in\jsp\Car.java"/>
 			<item value="C:\Users\ps690\OneDrive\Desktop\Spring\spring1\src\main\java\in\jsp\Driver.java"/>
 		</list>
@@ -50,6 +51,8 @@
 		<list key="name">
 		</list>
 		<list key="artifactId">
+			<item value="setter-based-di-object-annotation"/>
+			<item value="annotation-config-bean"/>
 			<item value="configuration-using-annotations"/>
 			<item value="config-xml-component"/>
 			<item value="setter-based-di-map-xml"/>
