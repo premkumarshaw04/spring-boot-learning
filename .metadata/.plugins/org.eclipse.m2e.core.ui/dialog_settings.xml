@@ -51,6 +51,7 @@
 		<list key="name">
 		</list>
 		<list key="artifactId">
+			<item value="09-annotation-config-bean"/>
 			<item value="setter-based-di-object-annotation"/>
 			<item value="annotation-config-bean"/>
 			<item value="configuration-using-annotations"/>
