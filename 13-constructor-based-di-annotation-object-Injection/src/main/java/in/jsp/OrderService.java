@@ -11,6 +11,7 @@ public class OrderService {
 	public OrderService(EmailService emailService) {
 		this.emailService = emailService;
 	}
+	//@Autowired is not mandatory when we have only one constructor in the class.
 	
 	public void placeOrder() {
 		System.out.println("Order Placed");

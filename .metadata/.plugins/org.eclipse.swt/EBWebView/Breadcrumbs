@@ -60,3 +60,21 @@
 0:33:08 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
 0:33:08 Microsoft.Browser_Removed
 0:33:08 Widget Closed: WebView2MinimalFrame
+0:37:01 Tab12 StartNav63 #typed
+0:37:01 Tab12 FinishNav63
+0:37:01 Tab12 PageLoad
+0:37:03 Tab12 StartNav64 #typed
+0:37:03 Tab12 FinishNav64
+0:37:03 Tab12 PageLoad
+0:37:05 Tab12 StartNav65 #typed
+0:37:05 Tab12 FinishNav65
+0:37:05 Tab12 PageLoad
+0:37:05 Tab12 StartNav66 #typed
+0:37:05 Tab12 FinishNav66
+0:37:05 Tab12 PageLoad
+0:37:09 Tab8 StartNav67 #typed
+0:37:09 Tab8 FinishNav67
+0:37:09 Tab8 PageLoad
+0:39:25 Tab12 StartNav68 #typed
+0:39:25 Tab12 FinishNav68
+0:39:25 Tab12 PageLoad
