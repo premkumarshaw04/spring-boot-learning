@@ -51,6 +51,7 @@
 		<list key="name">
 		</list>
 		<list key="artifactId">
+			<item value="16-multiple-beans-of-same-type-primary"/>
 			<item value="16-multiple-beans-of-same-type"/>
 			<item value="13-constructor-based-di-annotation-object-Injection"/>
 			<item value="12-constructor-based-di-annotation-value"/>
