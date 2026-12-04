@@ -1,8 +1,0 @@
-package in.jsp;
-
-public class Employee {
-	private String name;
-	private int empId;
-	private double salary;
-	
-}

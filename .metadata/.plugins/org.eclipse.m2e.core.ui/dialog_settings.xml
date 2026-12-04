@@ -2,6 +2,7 @@
 <section name="Workbench">
 	<section name="MavenProjectWizardLocationPage">
 		<list key="location">
+			<item value="C:\Users\ps690\OneDrive\Desktop\Spring\19-bean-lifeCycle-InitializingBean-interface"/>
 			<item value="C:\Users\ps690\OneDrive\Desktop\Spring\setter-based-di-value-annotation\src\main\java\in\jsp\Driver.java"/>
 			<item value="C:\Users\ps690\OneDrive\Desktop\Spring\constructor-based-di-object-xml\src\main\java\in\jsp\Car.java"/>
 			<item value="C:\Users\ps690\OneDrive\Desktop\Spring\spring1\src\main\java\in\jsp\Driver.java"/>
@@ -51,6 +52,10 @@
 		<list key="name">
 		</list>
 		<list key="artifactId">
+			<item value="20-bean-lifeCycle-init-method"/>
+			<item value="19-bean-lifeCycle-InitializingBean-interface"/>
+			<item value="17-bean-lifecycle-post-construct"/>
+			<item value="bean-li"/>
 			<item value="16-multiple-beans-of-same-type-primary"/>
 			<item value="16-multiple-beans-of-same-type"/>
 			<item value="13-constructor-based-di-annotation-object-Injection"/>
@@ -62,9 +67,6 @@
 			<item value="config-xml-component"/>
 			<item value="setter-based-di-map-xml"/>
 			<item value="setter-based-di-list-injection"/>
-			<item value="setter-based-di-object-xml"/>
-			<item value="setter-based-di-xml"/>
-			<item value="spring1"/>
 		</list>
 		<list key="projectNameTemplate">
 			<item value="[artifactId]"/>
