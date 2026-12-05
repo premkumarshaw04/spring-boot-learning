@@ -2,6 +2,8 @@
 <section name="Workbench">
 	<section name="MavenProjectWizardLocationPage">
 		<list key="location">
+			<item value="C:\Users\ps690\OneDrive\Desktop\Spring\08-configuration-using-annotations"/>
+			<item value="C:\Users\ps690\OneDrive\Desktop\Spring\20-bean-lifeCycle-init-method\src\main\java\in\jsp\Driver.java"/>
 			<item value="C:\Users\ps690\OneDrive\Desktop\Spring\19-bean-lifeCycle-InitializingBean-interface"/>
 			<item value="C:\Users\ps690\OneDrive\Desktop\Spring\setter-based-di-value-annotation\src\main\java\in\jsp\Driver.java"/>
 			<item value="C:\Users\ps690\OneDrive\Desktop\Spring\constructor-based-di-object-xml\src\main\java\in\jsp\Car.java"/>
@@ -17,6 +19,7 @@
 		</list>
 	</section>
 	<section name="MavenProjectWizardArchetypePage">
+		<item key="catalog" value="All Catalogs"/>
 		<list key="projectNameTemplate">
 			<item value="[artifactId]"/>
 			<item value="[artifactId]-TRUNK"/>
@@ -52,21 +55,7 @@
 		<list key="name">
 		</list>
 		<list key="artifactId">
-			<item value="20-bean-lifeCycle-init-method"/>
-			<item value="19-bean-lifeCycle-InitializingBean-interface"/>
-			<item value="17-bean-lifecycle-post-construct"/>
-			<item value="bean-li"/>
-			<item value="16-multiple-beans-of-same-type-primary"/>
-			<item value="16-multiple-beans-of-same-type"/>
-			<item value="13-constructor-based-di-annotation-object-Injection"/>
-			<item value="12-constructor-based-di-annotation-value"/>
-			<item value="09-annotation-config-bean"/>
-			<item value="setter-based-di-object-annotation"/>
-			<item value="annotation-config-bean"/>
-			<item value="configuration-using-annotations"/>
-			<item value="config-xml-component"/>
-			<item value="setter-based-di-map-xml"/>
-			<item value="setter-based-di-list-injection"/>
+			<item value="21-bean-lifeCycle-destruction-pre-destroy"/>
 		</list>
 		<list key="projectNameTemplate">
 			<item value="[artifactId]"/>
